@@ -14,3 +14,6 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
+## Requesting changes
+
+This repository does not accept pull requests. Any change, fix or improvement must be requested through an issue: [Open an issue](https://github.com/vgarcias/skills-introduction-to-github/issues/new).
